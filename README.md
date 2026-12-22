@@ -210,7 +210,7 @@ npm run cf-typegen       # regenerate cloudflare-env.d.ts after changing wrangle
 
 Keep `.env*` files with secrets out of the working tree when building for a deploy: OpenNext copies Next.js `.env` files into the Worker bundle.
 The [`Deploy`](.github/workflows/deploy.yml) workflow deploys `main` after CI passes on it, once the `CLOUDFLARE_API_TOKEN` repository secret exists; until then it skips.
-Only `main` deploys, so `release/*` branches from the release train never do (on Vercel, `vercel.json` turns them off).
+Only `main` deploys.
 Auth.js builds its URLs from `AUTH_URL`, so register `https://pivot.n8builds.dev/api/auth/callback/github` as the GitHub OAuth app's callback URL.
 
 ### Reading the logs
